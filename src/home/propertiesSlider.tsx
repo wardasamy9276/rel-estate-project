@@ -1,5 +1,6 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
+
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -14,7 +15,19 @@ import luxuryVillaImg from "../assets/imgs/photo-1600585154340-be6161a56a0c.jpg"
 import duplexImg from "../assets/imgs/photo-1600607687939-ce8a6c25118c.jpg";
 import heroImg from "../assets/imgs/imgHero.jpg";
 
-const properties = [
+// ✅ نضيف interface لتعريف نوع البيانات
+interface Property {
+  id: number;
+  title: string;
+  price: string;
+  location: string;
+  type: string;
+  rating: number;
+  image: string;
+  features: string[];
+}
+
+const properties: Property[] = [
   {
     id: 1,
     title: "فيلا فاخرة",
